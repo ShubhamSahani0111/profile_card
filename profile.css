@@ -1,0 +1,67 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: serif;
+}
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(229, 229, 229)
+}
+.card{
+    width: 600px;
+    height: 300px;
+    display: grid;
+    grid-template-columns: 200px 380px;
+    gap: 20px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);;
+    border-radius: 8px;
+    background-color: white;
+
+}
+.pic{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 5px;
+}
+.circle{
+    display: flex;
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background-color: #8b18a1;
+    align-items: center;
+    justify-content:center;
+}
+.circle img{
+    width: 195px;
+    height: 195px;
+    border-radius: 50%;
+}
+h1{
+    margin-top: 30px;
+    font-size: 40px;
+}
+h3{
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+h6{
+    font-size: 15px;
+    color:rgb(88, 95, 100);
+    margin-bottom: 30px;
+}
+.tag img{
+    width:40px;
+    margin-right: 30px;
+}
+.tag img:hover{
+    width:50px;
+    transition-property: width;
+    transition-duration: .5s;
+    transition-timing-function: cubic-bezier(0.455, 0.03, 0.515, 0.955);
+}
